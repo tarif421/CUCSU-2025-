@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="bn">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Student Information Form</title>
+    <link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+    <div class="form-container">
+        <h2>Student Information</h2>
+
+        <!-- Form with FormSubmit -->
+        <form action="https://formsubmit.co/tarif305@gmail.com" method="POST">
+            <!-- Student Info -->
+            <label for="name">নাম</label>
+            <input type="text" id="name" name="name" placeholder="আপনার নাম লিখুন" required>
+
+            <label for="roll">রোল নাম্বার</label>
+            <input type="text" id="roll" name="roll" placeholder="রোল নাম্বার" required>
+
+            <label for="class">ক্লাস</label>
+            <input type="text" id="class" name="class" placeholder="ক্লাস লিখুন" required>
+
+            <!-- Questions -->
+            <label for="q1">প্রশ্ন ১: আপনার প্রিয় বিষয় কোনটি? কেন?</label>
+            <textarea id="q1" name="q1" placeholder="আপনার উত্তর লিখুন..."></textarea>
+
+            <label for="q2">প্রশ্ন ২: পড়াশোনায় কোন বিষয়টিকে সবচেয়ে কঠিন মনে হয়?</label>
+            <textarea id="q2" name="q2" placeholder="আপনার উত্তর লিখুন..."></textarea>
+
+            <label for="q3">প্রশ্ন ৩: ভবিষ্যতে আপনি কী হতে চান?</label>
+            <textarea id="q3" name="q3" placeholder="আপনার উত্তর লিখুন..."></textarea>
+
+            <label for="q4">প্রশ্ন ৪: ক্লাসে আপনি সবচেয়ে বেশি কী শিখতে চান?</label>
+            <textarea id="q4" name="q4" placeholder="আপনার উত্তর লিখুন..."></textarea>
+
+            <label for="q5">প্রশ্ন ৫: আপনার শিক্ষক/স্কুল সম্পর্কে একটি মন্তব্য লিখুন।</label>
+            <textarea id="q5" name="q5" placeholder="আপনার উত্তর লিখুন..."></textarea>
+
+            <!-- Hidden fields -->
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_subject" value="New Student Form Submission">
+            <input type="hidden" name="_next" value="thankyou.html">
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</body>
+
+</html>
